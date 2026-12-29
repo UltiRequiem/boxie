@@ -15,8 +15,8 @@ colorama = "^0.4.4"
 
 
 [tool.poetry.group.dev.dependencies]
-black = "*"
-pylint = "*"
+black = { version = ">=26.10.1", python = ">=3.10" }
+pylint = { version = ">=4.0.9", python = ">=3.10" }
 
 
 [tool.poetry.scripts]
