@@ -6,7 +6,7 @@ from .core import main, boxier, box_borders
 
 
 # Package Configuration
-__version__ = "1.1.1"
+__version__ = "1.3.2"
 __package_name__ = "boxie"
 __author__ = "Eliaz Bobadilla"
 __author_email__ = "eliaz.bobadilladev@gmail.com"

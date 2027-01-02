@@ -1,5 +1,5 @@
 {
-  "format": "poetry run black .",
-  "lint": "poetry run pylint boxie",
-  "package":"poetry build && poetry publish"
+  "format": "uv run ruff format .",
+  "lint": "uv run ruff check .",
+  "package": "uv build"
 }
