@@ -31,3 +31,9 @@ dev = ["ruff>=0.17.8"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["boxie"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

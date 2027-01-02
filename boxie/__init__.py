@@ -2,8 +2,9 @@
 Boxie function and Box Border decorator
 """
 
-from .core import main, boxier, box_borders
+from .core import box_borders, boxier, main
 
+__all__ = ["box_borders", "boxier", "main"]
 
 # Package Configuration
 __version__ = "1.3.2"
