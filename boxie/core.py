@@ -1,10 +1,11 @@
 """
 Core of The Project
 """
-from typing import Callable
-import sys
 
-from .ui import cprint, setup_colorama, red
+import sys
+from collections.abc import Callable
+
+from .ui import cprint, red, setup_colorama
 
 setup_colorama()
 

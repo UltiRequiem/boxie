@@ -11,10 +11,8 @@ pip install boxie
 To get the last version:
 
 ```bash
-pip install git+https:/github.com/UltiRequiem/boxie
+pip install git+https://github.com/UltiRequiem/boxie
 ```
-
-If you are on Linux you may need to use sudo to access this globally.
 
 ## Usage
 
